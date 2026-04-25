@@ -9,7 +9,3 @@ server_scripts {
     'config.lua',
     'server.lua',
 }
-
-files {
-    'state.json',
-}
