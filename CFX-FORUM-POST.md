@@ -14,7 +14,7 @@ This is a draft of the post to make on `forum.cfx.re` under **Server Development
 
 > **DiscordKit** is a bundle of 5 small, focused FiveM server resources that bridge your server to Discord via webhooks. No Discord bot, no shared library, no framework lock-in. Install whatever you need, ignore the rest.
 >
-> Free under MIT. GitHub: <https://github.com/velis_vardanyan/discordkit> *(replace once published)*
+> Free under MIT. GitHub: <https://github.com/vel-77/discordkit> *(replace once published)*
 
 ### What's in the bundle
 
@@ -45,7 +45,7 @@ This is a draft of the post to make on `forum.cfx.re` under **Server Development
 
 ### Installation
 
-See the [INSTALL.md](https://github.com/velis_vardanyan/discordkit/blob/main/INSTALL.md) in the repo for the full guide. Short version: drop folder into `resources/[local]/`, paste webhook URL into `config.lua`, add `ensure <name>` to `server.cfg`.
+See the [INSTALL.md](https://github.com/vel-77/discordkit/blob/main/INSTALL.md) in the repo for the full guide. Short version: drop folder into `resources/[local]/`, paste webhook URL into `config.lua`, add `ensure <name>` to `server.cfg`.
 
 ### Compatibility
 
@@ -68,7 +68,7 @@ A paid v2 with extra features (Discord-side commands, ban storage, multi-channel
 ## Posting checklist
 
 - [ ] GitHub repo published and accessible
-- [ ] Replace placeholder URLs (`velis_vardanyan/discordkit`) with the real repo URL
+- [ ] Replace placeholder URLs (`vel-77/discordkit`) with the real repo URL
 - [ ] At least 4-5 screenshots attached (drag-and-drop into the editor)
 - [ ] Discord support invite link added
 - [ ] Tagged: `release`, `standalone`, `discord`, `webhook`, `free`

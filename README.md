@@ -45,7 +45,7 @@ Each resource ships with a console-only test command (`dctest`, `chattest`, `adm
 
 ## Support
 
-Issues and feature requests: [GitHub Issues](https://github.com/velis_vardanyan/discordkit/issues) (replace once published)
+Issues and feature requests: [GitHub Issues](https://github.com/vel-77/discordkit/issues) (replace once published)
 Discord: *(invite link goes here once support server is live)*
 
 ## License
