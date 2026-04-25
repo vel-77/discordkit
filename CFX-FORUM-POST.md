@@ -36,12 +36,22 @@ This is a draft of the post to make on `forum.cfx.re` under **Server Development
 
 ### Screenshots
 
-*(Add screenshots showing each embed type before posting:)*
-- Player Joined / Disconnected embeds (`discord-connect-log`)
-- A batched chat post (`discord-chat-relay`)
-- Admin KICK / WARN / NOTE embeds (`discord-admin-log`)
-- A `/report` embed with role mention (`discord-report-system`)
-- The auto-updating status embed (`discord-server-status`)
+*(Drag and drop these from `screenshots/` in the repo, or from your local copy, into the Cfx forum editor — it'll upload them automatically.)*
+
+**`discord-connect-log`** — Player connecting / joined / disconnected
+![01-connect-log.png]
+
+**`discord-chat-relay`** — Multiple in-game chat lines batched into one Discord post
+![02-chat-relay.png]
+
+**`discord-admin-log`** — KICK / WARN / NOTE admin embeds
+![03-admin-log.png]
+
+**`discord-report-system`** — Player report with reporter, target, location, identifiers
+![04-report-system.png]
+
+**`discord-server-status`** — Single self-updating status embed (note "40 seconds ago" label, proving the message-edit API works)
+![05-server-status.png]
 
 ### Installation
 
@@ -73,7 +83,7 @@ A paid v2 with extra features (Discord-side commands, ban storage, multi-channel
 
 - [ ] GitHub repo published and accessible
 - [ ] Replace placeholder URLs (`vel-77/discordkit`) with the real repo URL
-- [ ] At least 4-5 screenshots attached (drag-and-drop into the editor)
+- [x] Screenshots ready in `screenshots/` (drag-and-drop the 5 PNGs into the editor)
 - [x] Discord support invite link added (https://discord.gg/KjE2MtTf4r)
 - [ ] Tagged: `release`, `standalone`, `discord`, `webhook`, `free`
 - [ ] Pin the thread to your profile or share in Cfx Discord #releases-promotion if it exists

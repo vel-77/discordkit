@@ -14,6 +14,23 @@ Standalone — works with any framework (ESX, QBCore, qbox, vRP) or none.
 | [`discord-report-system`](./resources/discord-report-system) | `/report` command for any player, with rate-limit + role mention |
 | [`discord-server-status`](./resources/discord-server-status) | Single self-updating Discord embed showing live server stats |
 
+## Preview
+
+### discord-connect-log
+![Player connecting / joined / disconnected embeds](./screenshots/01-connect-log.png)
+
+### discord-chat-relay
+![Batched chat lines as a single Discord message](./screenshots/02-chat-relay.png)
+
+### discord-admin-log
+![KICK, WARN, NOTE admin action embeds](./screenshots/03-admin-log.png)
+
+### discord-report-system
+![Player report embed with reporter, target, location, identifiers](./screenshots/04-report-system.png)
+
+### discord-server-status
+![Live self-updating server status embed](./screenshots/05-server-status.png)
+
 ## Why use it
 
 - **No Discord bot to host or maintain** — just webhooks
