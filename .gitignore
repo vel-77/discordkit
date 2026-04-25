@@ -1,0 +1,14 @@
+# Runtime state written by resources at execution time
+**/state.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
