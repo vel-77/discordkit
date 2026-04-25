@@ -53,9 +53,13 @@ See the [INSTALL.md](https://github.com/vel-77/discordkit/blob/main/INSTALL.md) 
 - **Frameworks:** ESX, QBCore, qbox, vRP, standalone — no framework events used
 - **OneSync:** required only for `discord-report-system`'s reporter-location feature
 
-### Feedback
+### Support
 
-This is a v0.1 release. Please report issues / feature requests on the GitHub repo or in this thread.
+- **Discord:** <https://discord.gg/KjE2MtTf4r>
+- **GitHub Issues:** <https://github.com/vel-77/discordkit/issues>
+- **Forum thread:** here, replies welcome
+
+This is a v0.1 release. Please report issues / feature requests on the GitHub repo, in the Discord, or in this thread.
 
 A paid v2 with extra features (Discord-side commands, ban storage, multi-channel routing, themed embeds) is planned once the free version stabilizes — the free version stays MIT and free forever.
 
@@ -70,6 +74,6 @@ A paid v2 with extra features (Discord-side commands, ban storage, multi-channel
 - [ ] GitHub repo published and accessible
 - [ ] Replace placeholder URLs (`vel-77/discordkit`) with the real repo URL
 - [ ] At least 4-5 screenshots attached (drag-and-drop into the editor)
-- [ ] Discord support invite link added
+- [x] Discord support invite link added (https://discord.gg/KjE2MtTf4r)
 - [ ] Tagged: `release`, `standalone`, `discord`, `webhook`, `free`
 - [ ] Pin the thread to your profile or share in Cfx Discord #releases-promotion if it exists
